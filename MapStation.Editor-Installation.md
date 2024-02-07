@@ -1,0 +1,1 @@
+_how to download and install the Editor project for creating your own maps_
