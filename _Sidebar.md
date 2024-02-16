@@ -1,9 +1,8 @@
-[Home](https://github.com/BRCMapStation/Docs/wiki/Home)
+### [Home](https://github.com/BRCMapStation/Docs/wiki/Home)
 
 # Mechanics
 
+### [Mechanics Overview](https://github.com/BRCMapStation/Docs/wiki/Mechanics-Overview)
+
 ### [Skateboard Screw Pole](https://github.com/BRCMapStation/Docs/wiki/Skateboard-Screw-Pole)
-- [What does it do](https://github.com/BRCMapStation/Docs/wiki/Skateboard-Screw-Pole#what-does-it-do)
-- [Configuration](https://github.com/BRCMapStation/Docs/wiki/Skateboard-Screw-Pole#configuration)
-- [Watch out!](https://github.com/BRCMapStation/Docs/wiki/Skateboard-Screw-Pole#watch-out!)
 
