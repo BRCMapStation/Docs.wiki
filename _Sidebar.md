@@ -1,4 +1,4 @@
-### [Starting-up](https://github.com/BRCMapStation/Docs/wiki/Starting-up)
+## [Starting-up](https://github.com/BRCMapStation/Docs/wiki/Starting-up)
 
 ## Mechanics
 
