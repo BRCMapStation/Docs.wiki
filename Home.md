@@ -1,1 +1,34 @@
-Welcome to the Docs wiki!
+<ADD LOGO HERE>
+
+## [Starting-up](https://github.com/BRCMapStation/Docs/wiki/Starting-up)
+
+## Mechanics
+
+### [Overview](https://github.com/BRCMapStation/Docs/wiki/Mechanics-Overview)
+
+### [Cypher](https://github.com/BRCMapStation/Docs/wiki/Cypher)
+
+### [Glass](https://github.com/BRCMapStation/Docs/wiki/Glass)
+
+### [Graffiti Spot](https://github.com/BRCMapStation/Docs/wiki/Graffiti-Spot)
+
+### [Grind](https://github.com/BRCMapStation/Docs/wiki/Grind)
+
+### [Skateboard Screw Pole](https://github.com/BRCMapStation/Docs/wiki/Skateboard-Screw-Pole)
+
+### [Launcher](https://github.com/BRCMapStation/Docs/wiki/Launcher)
+
+### [Speed Zone](https://github.com/BRCMapStation/Docs/wiki/Speed-Zone)
+
+### [Sun](https://github.com/BRCMapStation/Docs/wiki/Sun)
+
+### [Teleporter](https://github.com/BRCMapStation/Docs/wiki/Teleporter)
+
+### [Vending Machine](https://github.com/BRCMapStation/Docs/wiki/Vending-Machine)
+
+### [Vert Ramp](https://github.com/BRCMapStation/Docs/wiki/Vert-Ramp)
+
+### [Walk Zone](https://github.com/BRCMapStation/Docs/wiki/Walk-Zone)
+
+### [Wallrun](https://github.com/BRCMapStation/Docs/wiki/Wallrun)
+
