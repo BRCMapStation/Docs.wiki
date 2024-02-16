@@ -1,4 +1,4 @@
-<ADD LOGO HERE>
+ADD LOGO HERE
 
 ## [Starting-up](https://github.com/BRCMapStation/Docs/wiki/Starting-up)
 
