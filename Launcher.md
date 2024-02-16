@@ -13,6 +13,6 @@ Scale the object to change the trigger size. For example, you could create a gia
 
 # Watch out!
 
-![image](https://github.com/BRCMapStation/Docs/assets/376504/2aa3fa28-be1f-4429-8d41-97a4288cc7eb)
+![image](https://github.com/BRCMapStation/Docs/assets/376504/ef504e4a-79b1-43f4-a807-c989b4fb949b)
 
 BRC reads the name of the nested GameObject to decide if it's "super."  Do not rename this nested GameObject.  You can rename the top-level GameObject.
