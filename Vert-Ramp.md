@@ -5,7 +5,7 @@
 
 ## What does it do
 
-Spawns a "Vert Ramp" mesh. They will behave the same way as the regular game Verts, adding a multiplier to your score when used in-game.
+Spawns a "Vert Ramp" mesh. It will behave the same way as the regular game's Verts, adding a multiplier to your score when used in-game.
 
 ![vert ramp in game](https://github.com/BRCMapStation/Docs/assets/26658205/d9ef7eb4-67b7-4185-9f94-02fe31bfbfc2)
 
