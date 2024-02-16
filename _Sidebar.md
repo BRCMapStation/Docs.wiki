@@ -1,6 +1,6 @@
 ### [Home](https://github.com/BRCMapStation/Docs/wiki/Home)
 
-### Mechanics
+## Mechanics
 
 ### [Overview](https://github.com/BRCMapStation/Docs/wiki/Mechanics-Overview)
 
