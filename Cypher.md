@@ -18,4 +18,9 @@ The Cypher object can be found under "GameObject > BRC MapStation" like many oth
 
 ![Please be sure to press the button as indicated by the arroww!](https://github.com/BRCMapStation/Docs/assets/103081518/fbd666ba-c6d6-4a20-aad0-5aa3c4e9605f)
 
+## Tips
+
+- The Cypher is scalable! Make it as big or as small as you like!
+
+- By turning off the "Mesh Renderer" on the "mesh" object under the "Cypher" hierarchy, you can hide the vanilla cypher object in-game while still having it function! Experiment with placing other meshes in its place for more unique visuals!
 
