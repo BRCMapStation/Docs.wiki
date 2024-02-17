@@ -7,7 +7,7 @@
 
 The vending machine dispenses boost when kicked. It can also be used for platforming challenges, since you can chain kick multiple vending machines in a row.
 
-We bundle a basic vending machine which looks like only one of the vending machines from the vanilla game.
+We bundle a basic vending machine which looks like the white vending machines from the vanilla game.
 
 ## Configuration
 
