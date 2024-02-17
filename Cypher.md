@@ -1,6 +1,6 @@
 # Cypher
 
-![A Cypher in a Unity Scene.](https://github.com/BRCMapStation/Docs/assets/103081518/4bc491e7-e8ca-4b45-a0a8-2d8ecb7beb71))
+![A Cypher in a Unity Scene.](https://github.com/BRCMapStation/Docs/assets/103081518/4bc491e7-e8ca-4b45-a0a8-2d8ecb7beb71)
 
 
 ## What Does This Do?
