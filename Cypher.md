@@ -16,6 +16,6 @@ The Cypher object can be found under "GameObject > BRC MapStation" like many oth
 
 **WARNING:** Remember to navigate to your "Cypher" object and generate a unique UID by hitting the generate button! Failure to do so can potentially break your map!
 
-![Please be sure to press the button indicated by the arroww!](https://github.com/BRCMapStation/Docs/assets/103081518/fbd666ba-c6d6-4a20-aad0-5aa3c4e9605f)
+![Please be sure to press the button as indicated by the arroww!](https://github.com/BRCMapStation/Docs/assets/103081518/fbd666ba-c6d6-4a20-aad0-5aa3c4e9605f)
 
 
