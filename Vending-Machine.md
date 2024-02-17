@@ -1,7 +1,7 @@
 # Vending Machine
 
-![image](https://github.com/BRCMapStation/Docs/assets/376504/51224188-aded-4ac7-93a5-725372a6e003)
-
+![image](https://github.com/BRCMapStation/Docs/assets/376504/d3be1b3c-c1f1-4d0d-86ac-e77356488d91)
+![image](https://github.com/BRCMapStation/Docs/assets/376504/2457a1e3-8d8d-43e1-aa3d-b559c8a695d8)
 
 ## What does it do
 
