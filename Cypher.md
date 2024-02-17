@@ -18,5 +18,4 @@ The Cypher object can be found under "GameObject > BRC MapStation" like many oth
 
 ![Please be sure to press the button indicated by the arroww!](https://github.com/BRCMapStation/Docs/assets/103081518/fbd666ba-c6d6-4a20-aad0-5aa3c4e9605f)
 
-)
 
