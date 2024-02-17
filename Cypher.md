@@ -24,3 +24,6 @@ The Cypher object can be found under "GameObject > BRC MapStation" like many oth
 
 - By turning off the "Mesh Renderer" on the "mesh" object under the "Cypher" hierarchy, you can hide the vanilla cypher object in-game while still having it function! Experiment with placing other meshes in its place for more unique visuals!
 
+![Visual for Tip #2.](https://github.com/BRCMapStation/Docs/assets/103081518/44ecb28a-7662-48cf-9646-da294a0780c3)
+
+
