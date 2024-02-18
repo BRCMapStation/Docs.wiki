@@ -2,7 +2,7 @@
 
 ## Troubleshooting
 
-### [The Doctor](https://github.com/BRCMapStation/Docs/wiki/Starting-up)
+### [The Doctor](https://github.com/BRCMapStation/Docs/wiki/Troubleshooting:-The-Doctor)
 
 ## Mechanics
 
