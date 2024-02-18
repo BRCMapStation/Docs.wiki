@@ -6,7 +6,7 @@
 
 ## Mechanics
 
-### [Adding Mechanics](https://github.com/BRCMapStation/Docs/wiki/Adding Mechanics)
+### [Adding Mechanics](https://github.com/BRCMapStation/Docs/wiki/Adding-Mechanics)
 
 ### [Cypher](https://github.com/BRCMapStation/Docs/wiki/Cypher)
 
