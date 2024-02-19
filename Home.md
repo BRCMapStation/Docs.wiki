@@ -2,9 +2,13 @@ ADD LOGO HERE
 
 ## [Starting-up](https://github.com/BRCMapStation/Docs/wiki/Starting-up)
 
+## Troubleshooting
+
+### [The Doctor](https://github.com/BRCMapStation/Docs/wiki/Troubleshooting:-The-Doctor)
+
 ## Mechanics
 
-### [Overview](https://github.com/BRCMapStation/Docs/wiki/Mechanics-Overview)
+### [Adding Mechanics](https://github.com/BRCMapStation/Docs/wiki/Adding-Mechanics)
 
 ### [Cypher](https://github.com/BRCMapStation/Docs/wiki/Cypher)
 
