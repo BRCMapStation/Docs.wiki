@@ -35,7 +35,7 @@ You can also add a new node by clicking on the node you want to expand, then cli
 
 ![image](https://github.com/BRCMapStation/Docs/assets/133804051/cd0e6089-fafe-4ac7-8a72-7597047bc476)
 
-## Features
+# Features
 
 **Almost every element in a grind prefab has it's own configuration options, everything that is in a red square in this image has options that you can modify to your will**
 
@@ -79,4 +79,14 @@ Disabling a corner boost on a line will make the player impossible to get a corn
 
 ![cornerboost](https://github.com/BRCMapStation/Docs/assets/133804051/3502d8b1-b03e-47e6-bf84-4264de072319)
 
+### Upward Grind Jump
+
+### Always Flip Back
+
+
+### Split Line
+
+The Split line button will split a line in 2, by adding a new node in the middle.
+
+![image](https://github.com/BRCMapStation/Docs/assets/133804051/326e38da-d84d-41d3-a5b4-b3babbb800ff)
 
