@@ -22,8 +22,9 @@ In this example, we have two teleports forming a crude elevator: `DoorTeleporter
 
 Teleport "A" must teleport the player to the `ExitSpawner` of "B" and vice-versa.
 
-![image](https://github.com/BRCMapStation/Docs/assets/376504/b39df922-a8ff-486c-a83b-66c0edcfbf57)
-![image](https://github.com/BRCMapStation/Docs/assets/376504/cca72904-345c-4fab-82e8-895ae1169c3d)
+![image](https://github.com/BRCMapStation/Docs/assets/376504/f1d21537-8827-4b26-9196-d7cab48fac23)
+
+![image](https://github.com/BRCMapStation/Docs/assets/376504/41070a3a-cf43-4a82-841b-9f831b1b5d82)
 
 To configure this, click `DoorTeleporterA`, then drag the `ExitSpawner` of `DoorTeleportB` onto "A"'s "Teleport To."  To Link B back to A, do the same with the opposite teleporter and exit.
 
