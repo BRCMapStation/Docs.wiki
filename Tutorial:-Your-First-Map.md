@@ -1,6 +1,6 @@
 # Your First Map
 
-This tutorial explains how to create a new, blank map, build it, load it in the game, and then iterate on changes.
+This tutorial explains how to create a blank map, build it, load it in the game, and then iterate on changes.
 
 ## Create a Blank Map
 
