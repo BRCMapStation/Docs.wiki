@@ -4,7 +4,7 @@ This tutorial explains how to create a blank map, build it, load it in the game,
 
 ## Create a Blank Map
 
-To start, in the "BRC MapStation" menu, choose "Create Map."
+In the "BRC MapStation" menu, choose "Create Map."
 
 ![image](https://github.com/BRCMapStation/Docs/assets/376504/1ca56981-a112-4681-bb37-21a2cc94bd85)
 
