@@ -2,7 +2,11 @@
 
 This tutorial explains how to create a blank map, build it, load it in the game, and then iterate on changes.
 
+It assumes you have already installed the MapStation plugin and editor by following the guide: [Starting Up](https://github.com/BRCMapStation/Docs/wiki/Starting-up)
+
 ## Create a Blank Map
+
+Open MapStation.Editor.
 
 In the "BRC MapStation" menu, choose "Create Map."
 
