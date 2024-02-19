@@ -72,6 +72,8 @@ Making maps is all about changing a few things in the Editor, rebuilding, and th
 
 Go back to your editor and add something from the "Game Object" -> "BRC MapStation" menu. In my example, I have added a vending machine, positioned in front of the spawn point.
 
+> ℹ️ **See also:** [Adding Mechanics](https://github.com/BRCMapStation/Docs/wiki/Adding-Mechanics)
+
 ![image](https://github.com/BRCMapStation/Docs/assets/376504/d9d6cc9f-ae04-49cb-934e-3c599475d284)
 
 Press F5 in the editor to rebuild the map. Then switch to the game and press F5 to reload the map. The game should go to a loading screen and reload your map with your changes.
