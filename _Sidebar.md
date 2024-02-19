@@ -24,6 +24,8 @@
 
 ### [Launcher](https://github.com/BRCMapStation/Docs/wiki/Launcher)
 
+### [Map Station Vert (script)](https://github.com/BRCMapStation/Docs/wiki/Map-Station-Vert-(Script))
+
 ### [Speed Zone](https://github.com/BRCMapStation/Docs/wiki/Speed-Zone)
 
 ### [Sun](https://github.com/BRCMapStation/Docs/wiki/Sun)
