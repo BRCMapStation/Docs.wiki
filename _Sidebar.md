@@ -1,5 +1,7 @@
 ## [Starting-up](https://github.com/BRCMapStation/Docs/wiki/Starting-up)
 
+## [Your First Map](https://github.com/BRCMapStation/Docs/wiki/Tutorial:-Your-First-Map)
+
 ## Troubleshooting
 
 ### [The Doctor](https://github.com/BRCMapStation/Docs/wiki/Troubleshooting:-The-Doctor)
