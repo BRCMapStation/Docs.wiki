@@ -1,4 +1,4 @@
-ADD LOGO HERE
+[Home](https://github.com/BRCMapStation/Docs/wiki/Home)
 
 ### [Starting-up](https://github.com/BRCMapStation/Docs/wiki/Starting-up)
 
@@ -23,6 +23,8 @@ ADD LOGO HERE
 ### [Skateboard Screw Pole](https://github.com/BRCMapStation/Docs/wiki/Skateboard-Screw-Pole)
 
 ### [Launcher](https://github.com/BRCMapStation/Docs/wiki/Launcher)
+
+### [Map Station Vert (script)](https://github.com/BRCMapStation/Docs/wiki/Map-Station-Vert-(Script))
 
 ### [Speed Zone](https://github.com/BRCMapStation/Docs/wiki/Speed-Zone)
 
