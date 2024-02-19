@@ -4,7 +4,7 @@
 
 ## What Does This Do?
 
-The teleporter is a trigger volume that, when touched by the player, teleports them to a new location, punctuated by a fade to black. For example, the entrance to every RoboBoy Post room is a teleporter.
+The teleporter is a trigger volume that, when touched by the player, teleports them to a new location, punctuated by a fade to black.
 
 ## Configuration
 
