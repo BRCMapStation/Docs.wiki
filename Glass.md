@@ -19,6 +19,6 @@ You can change "Break On" and "Break Sounds." Changing "Break Effect" is not cur
 
 ## Watch out!
 
-We avoid shipping Reptile's assets in MapStation.Editor, so you cannot see the screwpole's mesh in editor. You will see it in the game.
+We avoid shipping Reptile's assets in MapStation.Editor, so you cannot see the glass mesh in editor. You will see it in the game.
 
 If glass is not working correctly, If it breaks, we recommend deleting it and creating a new one from the right-click menu.
