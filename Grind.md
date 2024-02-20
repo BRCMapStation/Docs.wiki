@@ -81,8 +81,11 @@ Disabling a corner boost on a line will make the player impossible to get a corn
 
 ### Upward Grind Jump
 
+Jumping from a grind that is angled up will give you more height, uncheck the checkbox to disable it.
+
 ### Always Flip Back
 
+At the end of a grind, this makes your character do a 180 degree flip, uncheck the checkbox to disable it
 
 ### Split Line
 
