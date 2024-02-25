@@ -4,7 +4,7 @@
 ## What does it do?
 The primary purpose of a stage chunk is optimization, stage chunks are only active when the game camera is inside of their volume. Use them to disable and hide elements that are too far away from the camera, in order to save on resources.
 
-Some things, like Junk, **MUST** be inside if a stage chunk to work properly. Otherwise the game will crash.
+Some things, like [Junk](https://github.com/BRCMapStation/Docs/wiki/Junk), **MUST** be inside if a stage chunk to work properly. Otherwise the game will crash.
 
 ## Configuration
 By default, the chunk created from the `GameObject/BRC MapStation/Stage` Chunk menu has a single Box Collider. This is the volume of the chunk.
