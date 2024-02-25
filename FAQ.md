@@ -25,8 +25,8 @@ Check ⁠troubleshooting to see if other people have hit the same problem. Custo
 ### Start with BepInEx logs
 r2modman and Thunderstore have a button to copy your BepInEx logs for sharing on Discord: In Settings, go to "Copy log file contents to clipboard". See image
 
+![image](https://github.com/BRCMapStation/Docs/assets/376504/ace10604-42ce-46e9-8c57-1e6b18d500ae)
+
 ### If you crashed
 Share the player's log from AppData:
 `C:\Users\<your username here>\AppData\LocalLow\Team Reptile\Bomb Rush Cyberfunk\player.log`
-
-![image](https://github.com/BRCMapStation/Docs/assets/376504/ace10604-42ce-46e9-8c57-1e6b18d500ae)
