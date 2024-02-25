@@ -13,5 +13,4 @@ It's recommended that you change the size of the chunk using the Size parameters
 
 ![image](https://github.com/BRCMapStation/Docs/assets/42678262/20a66009-c365-43b3-a336-b837ba040f33)
 
-
-You can also add multiple Box Collider triggers as children of the Chunk in order to further modify the shape of the volume.
+You can also add multiple Box Collider triggers as children of the Chunk in order to further modify the shape of the volume. Keep in mind the layer for all these colliders must be set to `TriggerDetectPlayer`.
