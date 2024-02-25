@@ -32,6 +32,8 @@
 
 ### [Sun](https://github.com/BRCMapStation/Docs/wiki/Sun)
 
+### [Ambient Manager](https://github.com/BRCMapStation/Docs/wiki/Ambient-Manager)
+
 ### [Teleporter](https://github.com/BRCMapStation/Docs/wiki/Teleporter)
 
 ### [Vending Machine](https://github.com/BRCMapStation/Docs/wiki/Vending-Machine)
