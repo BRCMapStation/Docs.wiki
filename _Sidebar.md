@@ -4,6 +4,8 @@
 
 ### [Your First Map](https://github.com/BRCMapStation/Docs/wiki/Tutorial:-Your-First-Map)
 
+### [FAQ](https://github.com/BRCMapStation/Docs/wiki/FAQ)
+
 ## Troubleshooting
 
 ### [The Doctor](https://github.com/BRCMapStation/Docs/wiki/Troubleshooting:-The-Doctor)
