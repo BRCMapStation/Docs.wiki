@@ -4,7 +4,7 @@
 
 Use Unity Package Manager to install the new version.
 
-## Can I add <thing> from vanilla BRC to my map?
+## Can I add &lt;thing> from vanilla BRC to my map?
 
 If it's not in the right-click menu, probably not. This is an advanced topic, and the answer varied greatly depending on what you want to add.  Toilets, for example, are surprisingly complex.
 
