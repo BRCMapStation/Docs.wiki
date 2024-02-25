@@ -9,3 +9,5 @@ The sun illuminates the entire scene, inside and out. Every map needs a sun or e
 ## Configuration
 
 The sun can be placed anywhere in your scene, it does not need to be in the sky. Rotate it to control the direction of shadows.
+
+To change the color of the lighting, you must edit the [Ambient Manager Component](https://github.com/BRCMapStation/Docs/wiki/Ambient-Manager) that's attached to the Sun by default.
