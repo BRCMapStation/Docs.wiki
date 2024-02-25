@@ -48,7 +48,7 @@ https://public-cdn.cloud.unity3d.com/hub/prod/UnityHubSetup.exe
 
 ### Step 1 : Setting up the unity project ###
 
-From the Github download page, download and extract "MapStation.Editor.zip"
+From the [MapStation Github Repo](https://github.com/BRCMapStation/MapStation), download and extract "MapStation.Editor.zip" from the latest release
 
 ![image](https://github.com/BRCMapStation/Docs/assets/133804051/f59a58ba-1e2c-4136-bf1b-1c25ded5b524)
 ![image](https://github.com/BRCMapStation/Docs/assets/133804051/d1250a57-bf7d-4e21-b3c8-f5f82df90b84)
