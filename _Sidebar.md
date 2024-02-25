@@ -14,6 +14,8 @@
 
 ### [Adding Mechanics](https://github.com/BRCMapStation/Docs/wiki/Adding-Mechanics)
 
+### [Spawners](https://github.com/BRCMapStation/Docs/wiki/Spawners)
+
 ### [Cypher](https://github.com/BRCMapStation/Docs/wiki/Cypher)
 
 ### [Glass](https://github.com/BRCMapStation/Docs/wiki/Glass)
