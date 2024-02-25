@@ -15,9 +15,18 @@ You can move these black stars as you want to create your grind paths.
 ![image](https://github.com/BRCMapStation/Docs/assets/133804051/8cb0f0ff-6cc4-485d-9f16-0621bb67d7dc)
 
 
-In game, on contact with a line, the player will start grinding alongside the lines, exactly like how it behaves ingame.
+In game, on contact with a line, the player will start grinding alongside the lines.
 
 ![image](https://github.com/BRCMapStation/Docs/assets/133804051/a4d53871-ff25-430d-b07b-d5aac59af17d)
+
+## Tips
+
+It is recommended that you make the grindable surface beneath the grind lines (Such as the fence or rail mesh) either non-collideable or give it the "NonStableSurface" layer. 
+
+GameObjects under the "NonStableSurface" layer can't be skated on and will always be treated as a wall, which will prevent issues with combos being broken when you jump from the grind due to immediately landing on the surface.
+
+![image](https://github.com/BRCMapStation/Docs/assets/42678262/671a5402-3c49-47dc-b3ff-92e482b92fa0)
+
 
 ## Longer and turning Grinds
 
