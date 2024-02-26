@@ -6,3 +6,5 @@ Junk is a component. GameObjects that hold this component will be frozen at the 
 
 ## Considerations
 Junk GameObjects **MUST** be placed inside of a [Stage Chunk](https://github.com/BRCMapStation/Docs/wiki/Stage-Chunk), otherwise the game will crash.
+
+Junk GameObjects need to be in the Junk layer and have a Collider and Rigidbody. These will be automatically added when you add the Junk component to any GameObject.
