@@ -2,11 +2,9 @@
 
 ![image](https://github.com/BRCMapStation/Docs/assets/133804051/b82e9f9f-d9b2-4972-8068-a5e778787a46)
 
-## What does it do
+## What Does It Do?
 
-Adds a Grind Prefab to your unity scene.
-You do not need a model to make grinds work, models are merely decorations.
-
+The Grinds feature adds a Grind Prefab into your scene. The grind system works independently from models, with their own visualizer and collision system.
 This prefab has 2 important elements, the nodes and the line.
 
 Nodes are the black stars in the grind prefab, while the lines are the red bars between the nodes
@@ -24,6 +22,8 @@ In game, on contact with a line, the player will start grinding alongside the li
 It is recommended that you make the grindable surface beneath the grind lines (Such as the fence or rail mesh) either non-collideable or give it the "NonStableSurface" layer. 
 
 GameObjects under the "NonStableSurface" layer can't be skated on and will always be treated as a wall, which will prevent issues with combos being broken when you jump from the grind due to immediately landing on the surface.
+
+In order to create a closed circuit, select two non-connected grind nodes at the same time with Shift+Click and then click on the new "Connect Rails" button in the inspector.
 
 ![image](https://github.com/BRCMapStation/Docs/assets/42678262/671a5402-3c49-47dc-b3ff-92e482b92fa0)
 
