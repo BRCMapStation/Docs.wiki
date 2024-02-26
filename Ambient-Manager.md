@@ -19,7 +19,7 @@ Shaders have to be programmed to take into account this lighting. Default Unity 
 ![image](https://github.com/BRCMapStation/Docs/assets/42678262/56c5746d-807f-478d-b1c0-c0f42800ff83)
 
 ## Making custom shaders compatible
-You can check out the `BRCCommon.cginc` and `ÀmbientEnvironment.shader` files located under `Assets/Misc/Shaders` to get an idea of how shaders fetch these lighting colors and utilize them.
+You can check out the `BRCCommon.cginc` and `AmbientEnvironment.shader` files located under `Assets/Misc/Shaders` to get an idea of how shaders fetch these lighting colors and utilize them.
 
 The light color is passed to the `LightColor` `float4` property to all shaders, while the shadow color is passed to the `ShadowColor` `float4`.
 
