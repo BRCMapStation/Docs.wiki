@@ -19,4 +19,4 @@ The Vert Ramp comes with a mesh collider already active and a Vert Shape script.
 
 ![vert ramp script](https://github.com/BRCMapStation/Docs/assets/26658205/515c68fb-36fc-44a4-8b26-832194f5e709)
 
-**The "Vert Shape" script and the "Map Station Vert" script are NOT the same. See [Map Station Vert (Script)](https://github.com/BRCMapStation/Docs/wiki/Map-Station-Vert) to learn more.**
+**The "Vert Shape" script and the "Map Station Vert" script are NOT the same. See [Map Station Vert](https://github.com/BRCMapStation/Docs/wiki/Map-Station-Vert) to learn more.**
