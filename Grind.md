@@ -9,6 +9,7 @@ This prefab has 2 important elements, the nodes and the line.
 
 Nodes are the black stars in the grind prefab, while the lines are the red bars between the nodes
 You can move these black stars as you want to create your grind paths.
+
 ![image](https://github.com/BRCMapStation/Docs/assets/133804051/5aa02aee-b48e-4121-95f8-ed96a4fde56c)
 ![image](https://github.com/BRCMapStation/Docs/assets/133804051/8cb0f0ff-6cc4-485d-9f16-0621bb67d7dc)
 
@@ -19,7 +20,7 @@ In game, on contact with a line, the player will start grinding alongside the li
 
 ## Tips
 
-It is recommended that you make the grindable surface beneath the grind lines (Such as the fence or rail mesh) either non-collideable or give it the "NonStableSurface" layer. 
+It is recommended that you disable Mesh Collision for any surface below the grind prefab,(Such as the fence or rail mesh) or give it the "NonStableSurface" layer. Alternatively, if all area below your mesh is vital for collision (for instance, if there is no actual grind-rail, but only a decoration you wish to be able to grind upon) once your grind rail is placed, slightly elevate it so it is not actively colliding with any meshes below.
 
 GameObjects under the "NonStableSurface" layer can't be skated on and will always be treated as a wall, which will prevent issues with combos being broken when you jump from the grind due to immediately landing on the surface.
 
