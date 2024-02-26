@@ -25,3 +25,8 @@ You can also apply a material to the mesh directly (visual results may vary).
 ## Watch out!
 
 The wallrun will only be executable on one side of the mesh. The side which you can utilize in game is depicted in Unity by footsteps, while the other unusable side is covered by a red 'X' as seen on top of the page.
+
+If you want to make the wallrun invisible, click on your wallrun prefab and open it, then click on the Object in the dropdown, then on the unity inspector click on the checkbox to disable the 'Mesh Renderer' component.
+
+![wallruntuto](https://github.com/BRCMapStation/Docs/assets/133804051/9d892276-dbb1-43f3-89c2-7a534e7de459)
+
