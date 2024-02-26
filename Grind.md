@@ -24,8 +24,6 @@ It is recommended that you disable Mesh Collision for any surface below the grin
 
 GameObjects under the "NonStableSurface" layer can't be skated on and will always be treated as a wall, which will prevent issues with combos being broken when you jump from the grind due to immediately landing on the surface.
 
-In order to create a closed circuit, select two non-connected grind nodes at the same time with Shift+Click and then click on the new "Connect Rails" button in the inspector.
-
 ![image](https://github.com/BRCMapStation/Docs/assets/42678262/671a5402-3c49-47dc-b3ff-92e482b92fa0)
 
 
