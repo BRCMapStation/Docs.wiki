@@ -18,7 +18,7 @@ Try reinstalling MapStation and restarting the game twice. Check if it sends you
 
 ## Another mod is broken when I use MapStation
 
-Check ⁠troubleshooting to see if other people have hit the same problem. Custom maps are a big change, sometimes mods must be updated for compatibility.
+Check ⁠Discord to see if other people have hit the same problem. Custom maps are a big change, sometimes mods must be updated for compatibility.
 
 ## Where is my log file?
 
