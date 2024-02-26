@@ -7,7 +7,7 @@ The primary purpose of a stage chunk is optimization, stage chunks are only acti
 Some things, like [Junk](https://github.com/BRCMapStation/Docs/wiki/Junk), **MUST** be inside of a stage chunk to work properly. Otherwise the game will crash.
 
 ## Configuration
-By default, the chunk created from the `GameObject/BRC MapStation/Stage` Chunk menu has a single Box Collider. This is the volume of the chunk.
+By default, the chunk created from the `GameObject/BRC MapStation/Stage Chunk` menu has a single Box Collider. This is the volume of the chunk.
 
 It's recommended that you change the size of the chunk using the Size parameters in the Box Collider component rather than modifying the Scale in the Transform, to avoid resizing map elements that may be inside of the chunk.
 
