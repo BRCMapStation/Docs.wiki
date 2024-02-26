@@ -12,5 +12,3 @@ By default, the chunk created from the `GameObject/BRC MapStation/Stage Chunk` m
 It's recommended that you change the size of the chunk using the Size parameters in the Box Collider component rather than modifying the Scale in the Transform, to avoid resizing map elements that may be inside of the chunk.
 
 ![image](https://github.com/BRCMapStation/Docs/assets/42678262/20a66009-c365-43b3-a336-b837ba040f33)
-
-You can also add multiple Box Collider triggers as children of the Chunk in order to further modify the shape of the volume. Keep in mind the layer for all these colliders must be set to `TriggerDetectPlayer`.
