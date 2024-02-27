@@ -6,6 +6,8 @@
 
 ### [FAQ](https://github.com/BRCMapStation/Docs/wiki/FAQ)
 
+### [Upgrading the Unity Project](https://github.com/BRCMapStation/Docs/wiki/Upgrading-the-Unity-Project)
+
 ## Troubleshooting
 
 ### [The Doctor](https://github.com/BRCMapStation/Docs/wiki/Troubleshooting:-The-Doctor)
