@@ -2,7 +2,7 @@
 
 ## How do I upgrade MapStation.Editor?
 
-Use Unity Package Manager to install the new version.
+Check [Upgrading the Unity Project](https://github.com/BRCMapStation/Docs/wiki/Upgrading-the-Unity-Project)
 
 ## Can I add &lt;thing> from vanilla BRC to my map?
 
