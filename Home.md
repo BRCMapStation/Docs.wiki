@@ -1,5 +1,7 @@
 [Home](https://github.com/BRCMapStation/Docs/wiki/Home)
 
+## General
+
 ### [Starting up](https://github.com/BRCMapStation/Docs/wiki/Starting-up)
 
 ### [Your First Map](https://github.com/BRCMapStation/Docs/wiki/Tutorial:-Your-First-Map)
