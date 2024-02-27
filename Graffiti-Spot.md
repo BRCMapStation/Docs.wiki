@@ -21,6 +21,7 @@ The area on which the graffiti will be displayed is previewed by a pink rectangl
 
 ![graffiti size variants in project](https://github.com/BRCMapStation/Docs/assets/26658205/78d467a4-f232-421b-9233-e62a97ed3604)
 
+You might also want to uncheck the "Report As Crime" box, if you don't want players getting heat for tagging the spot.
 
 ## Watch out!
 
