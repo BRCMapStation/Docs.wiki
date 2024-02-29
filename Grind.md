@@ -74,7 +74,9 @@ If you need to orient nodes to be upright or upside down, you can click on a nod
 ### Poles
 
 Checking the "Is Pole" checkbox will turn the current end of the line into a pole.
-The Pole end of the line is decided by the order of the nodes, so in a grind with 2 nodes, Node 2 will be the Pole top.
+When the player reaches the end of a grind and it's a pole, they handplant.
+
+> :warning: **WARNING**: This *also* happens when going *down* a pole: the player handplants inside the pole. Avoid this by adding an extra non-pole line at the bottom.
 
 ![pole](https://github.com/BRCMapStation/Docs/assets/133804051/abfb1fa1-0ab2-46a3-953a-c0a9e05d7370)
 
@@ -101,3 +103,6 @@ The Split line button will split a line in 2, by adding a new node in the middle
 
 ![image](https://github.com/BRCMapStation/Docs/assets/133804051/326e38da-d84d-41d3-a5b4-b3babbb800ff)
 
+### Join Nodes, make loops
+
+Select two nodes at once and click "Join Nodes" to join them with a line. This can be used to make loops, among other things.
