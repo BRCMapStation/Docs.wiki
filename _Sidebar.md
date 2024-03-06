@@ -10,6 +10,8 @@
 
 ### [Upgrading the Unity Project](https://github.com/BRCMapStation/Docs/wiki/Upgrading-the-Unity-Project)
 
+### [Creating a Mini-Map](https://github.com/BRCMapStation/Docs/wiki/Creating-a-Mini%E2%80%90Map)
+
 ## Troubleshooting
 
 ### [The Doctor](https://github.com/BRCMapStation/Docs/wiki/Troubleshooting:-The-Doctor)
