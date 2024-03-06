@@ -40,6 +40,8 @@
 
 ### [Ambient Manager](https://github.com/BRCMapStation/Docs/wiki/Ambient-Manager)
 
+### [Ambient Trigger](https://github.com/BRCMapStation/Docs/wiki/Ambient-Trigger)
+
 ### [Teleporter](https://github.com/BRCMapStation/Docs/wiki/Teleporter)
 
 ### [Vending Machine](https://github.com/BRCMapStation/Docs/wiki/Vending-Machine)
