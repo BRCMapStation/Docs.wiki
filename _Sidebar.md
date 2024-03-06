@@ -55,3 +55,5 @@
 ### [Stage Chunk](https://github.com/BRCMapStation/Docs/wiki/Stage-Chunk)
 
 ### [Junk](https://github.com/BRCMapStation/Docs/wiki/Junk)
+
+### [Camera Zone](https://github.com/BRCMapStation/Docs/wiki/Camera-Zone)
