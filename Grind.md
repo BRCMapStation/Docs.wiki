@@ -18,11 +18,19 @@ In game, on contact with a line, the player will start grinding alongside the li
 
 ![image](https://github.com/BRCMapStation/Docs/assets/133804051/a4d53871-ff25-430d-b07b-d5aac59af17d)
 
-## Tips
+## Common Problems
 
-It is recommended that you disable Mesh Collision for any surface below the grind prefab,(Such as the fence or rail mesh) or give it the "NonStableSurface" layer. Alternatively, if all area below your mesh is vital for collision (for instance, if there is no actual grind-rail, but only a decoration you wish to be able to grind upon) once your grind rail is placed, slightly elevate it so it is not actively colliding with any meshes below.
+You might run into a problem where some grinds might break your combo when you jump out of them.
 
-GameObjects under the "NonStableSurface" layer can't be skated on and will always be treated as a wall, which will prevent issues with combos being broken when you jump from the grind due to immediately landing on the surface.
+The easiest way to fix this is by selecting the "GrindPath" child GameObject in your grind and checking "Prevent Combo Breaking" in the inspector.
+
+![image](https://github.com/BRCMapStation/Docs/assets/42678262/17ed7d68-7afb-44e8-8289-bc2553cba6e3)
+
+![image](https://github.com/BRCMapStation/Docs/assets/42678262/d15aabd7-a01d-4bf6-afbf-fa340eca40a6)
+
+This adds a very small buffer to when you can land on the floor after jumping out of a grind, making it so that you don't land on the surface below the grind immediately when you jump.
+
+Other ways to fix it are by elevating the grind rail above the surface below, or applying the "NonStableSurface" layer to the surface below, making it so that you slide off it instead of landing on it.
 
 ![image](https://github.com/BRCMapStation/Docs/assets/42678262/671a5402-3c49-47dc-b3ff-92e482b92fa0)
 
@@ -96,6 +104,10 @@ Jumping from a grind that is angled up will give you more height, uncheck the ch
 ### Always Flip Back
 
 At the end of a grind, this makes your character do a 180 degree flip, uncheck the checkbox to disable it
+
+### Sound Effects
+
+Lets you pick between a variety of sound effects for your grind line.
 
 ### Split Line
 
