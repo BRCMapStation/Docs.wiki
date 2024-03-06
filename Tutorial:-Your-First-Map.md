@@ -30,6 +30,8 @@ The editor will create a new, blank map.  Check the "Project" panel. Your map li
 <tr><td><code>README</code></td><td>Text description of your map, shown on your map's Thunderstore page.</td></tr>
 <tr><td><code>CHANGELOG</code></td><td>Included when uploading to Thunderstore.</td></tr>
 <tr><td><code>icon</code></td><td>The icon shown on your map's page on Thunderstore.</td></tr>
+<tr><td><code>MiniMap</code></td><td>The Mini-Map, shown on the phone and pause menu.</td></tr>
+<tr><td><code>MiniMapMaterial</code></td><td>Gradient material for your Mini-Map./td></tr>
 </table>
 
 Click "Properties" and set your map's display name and author. These can be different from the map's identifier and do not have formatting restrictions.
