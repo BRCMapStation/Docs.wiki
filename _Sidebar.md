@@ -64,5 +64,7 @@
 
 ### [Pedestrian](https://github.com/BRCMapStation/Docs/wiki/Pedestrian)
 
+### [Public Toilet](https://github.com/BRCMapStation/Docs/wiki/Public-Toilet)
+
 ## Other
 ### [Custom Pedestrians](https://github.com/BRCMapStation/Docs/wiki/Custom-Pedestrians-Setup)
