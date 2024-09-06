@@ -63,3 +63,6 @@
 ### [Street Life Cluster](https://github.com/BRCMapStation/Docs/wiki/Street-Life-Cluster)
 
 ### [Pedestrian](https://github.com/BRCMapStation/Docs/wiki/Pedestrian)
+
+## Other
+### [Custom Pedestrians](https://github.com/BRCMapStation/Docs/wiki/Custom-Pedestrians-Setup)
