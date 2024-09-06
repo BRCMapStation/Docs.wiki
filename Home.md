@@ -59,3 +59,7 @@
 ### [Junk](https://github.com/BRCMapStation/Docs/wiki/Junk)
 
 ### [Camera Zone](https://github.com/BRCMapStation/Docs/wiki/Camera-Zone)
+
+### [Street Life Cluster](https://github.com/BRCMapStation/Docs/wiki/Street-Life-Cluster)
+
+### [Pedestrian](https://github.com/BRCMapStation/Docs/wiki/Pedestrian)
