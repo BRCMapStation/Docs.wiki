@@ -66,5 +66,7 @@
 
 ### [Public Toilet](https://github.com/BRCMapStation/Docs/wiki/Public-Toilet)
 
+### [Game Audio](https://github.com/BRCMapStation/Docs/wiki/Game-Audio)
+
 ## Other
 ### [Custom Pedestrians](https://github.com/BRCMapStation/Docs/wiki/Custom-Pedestrians-Setup)
