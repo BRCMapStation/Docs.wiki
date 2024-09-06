@@ -23,6 +23,22 @@ The area on which the graffiti will be displayed is previewed by a pink rectangl
 
 You might also want to uncheck the "Report As Crime" box, if you don't want players getting heat for tagging the spot.
 
+## Projection techniques
+
+By default, the graffiti projection is a flat plane. This means that on uneven surfaces the decal will not wrap around properly around the geometry:
+
+![image](https://github.com/user-attachments/assets/c469d3c4-8f32-41e4-994a-15542d1e1fc0)
+
+Notice how the cube that's protruding out of the wall goes through the projection.
+
+This can be fixed by opening the graffiti object, and changing the "Technique" value on the Easy Decal components of the "topGraffiti" and "bottomGraffiti" objects to "Box":
+
+![image](https://github.com/user-attachments/assets/ded1da44-d161-4f98-8c2e-fcb4d181cf62)
+
+The graffiti should now properly wrap around any kind of geometry
+
+![image](https://github.com/user-attachments/assets/381c2c64-aab3-4a07-a42d-883e820434ab)
+
 ## Watch out!
 
 **YOU NEED to generate an Uid for each graffiti you add, always make sure to do it!**
