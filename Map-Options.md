@@ -48,5 +48,3 @@ The following will make the GameObject active when the "Quality" map option is s
 You can set the Filter Mode to "Option Doesnt Match Any Value" to invert the condition, so the GameObject will only be active when the map option is NOT "Medium" or "High"
 
 ![image](https://github.com/user-attachments/assets/ef909607-b674-4a97-89db-b41e21062962)
-
-Make sure your GameObject is set to Active when saving your scene for the component to work.
