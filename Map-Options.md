@@ -22,6 +22,7 @@ By default, the possible values will be OFF and ON, but you can remove/rename/ad
 The "Description" and "Preview Camera" fields are optional. These will be displayed in-game when the player is changing map options if they're set.
 
 If you want to create a Preview Camera, create a new Camera in your scene and give it the "Camera Registerer" component.
+
 ![image](https://github.com/user-attachments/assets/ba9613d5-dcbd-4dca-9a80-888511ed3c7b)
 
 Make sure the GameObject for the preview camera is not set to active, then assign it to your Map Option.
@@ -35,6 +36,7 @@ In-game, you should now have a "Map Options" app in your phone.
 ## Toggling GameObjects
 
 To make a GameObject activate/deactivate depending on map options, add an "Active On Map Option" component to it.
+
 ![image](https://github.com/user-attachments/assets/c2e4d4ba-17a3-45d9-82c6-9cdc694c54e0)
 
 Pick your desired option using the Option dropdown, and then add the Values you want to make the GameObject activate using the "Add" button under "Values"
