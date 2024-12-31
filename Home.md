@@ -70,5 +70,7 @@
 
 ### [Camera Override](https://github.com/BRCMapStation/Docs/wiki/Camera-Override)
 
+### [Navigation Mesh](https://github.com/BRCMapStation/Docs/wiki/Navigation-Mesh)
+
 ## Other
 ### [Custom Pedestrians](https://github.com/BRCMapStation/Docs/wiki/Custom-Pedestrians-Setup)
