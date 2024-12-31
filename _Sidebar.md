@@ -72,5 +72,7 @@
 
 ### [Navigation Mesh](https://github.com/BRCMapStation/Docs/wiki/Navigation-Mesh)
 
+### [Pickup](https://github.com/BRCMapStation/Docs/wiki/Pickup)
+
 ## Other
 ### [Custom Pedestrians](https://github.com/BRCMapStation/Docs/wiki/Custom-Pedestrians-Setup)
