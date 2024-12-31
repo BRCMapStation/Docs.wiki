@@ -74,5 +74,7 @@
 
 ### [Pickup](https://github.com/BRCMapStation/Docs/wiki/Pickup)
 
+### [Map Options](https://github.com/BRCMapStation/Docs/wiki/Map-Options)
+
 ## Other
 ### [Custom Pedestrians](https://github.com/BRCMapStation/Docs/wiki/Custom-Pedestrians-Setup)
