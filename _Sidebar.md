@@ -68,5 +68,7 @@
 
 ### [Game Audio](https://github.com/BRCMapStation/Docs/wiki/Game-Audio)
 
+### [Camera Override](https://github.com/BRCMapStation/Docs/wiki/Camera-Override)
+
 ## Other
 ### [Custom Pedestrians](https://github.com/BRCMapStation/Docs/wiki/Custom-Pedestrians-Setup)
