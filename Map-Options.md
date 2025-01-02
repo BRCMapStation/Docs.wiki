@@ -48,3 +48,9 @@ The following will make the GameObject active when the "Quality" map option is s
 You can set the Filter Mode to "Option Doesnt Match Any Value" to invert the condition, so the GameObject will only be active when the map option is NOT "Medium" or "High"
 
 ![image](https://github.com/user-attachments/assets/ef909607-b674-4a97-89db-b41e21062962)
+
+## Toggling Skyboxes
+
+To switch skyboxes using map options, create a GameObject with a "Skybox Switcher" and "Active On Map Option" components, configured as you wish.
+
+![image](https://github.com/user-attachments/assets/9fb87834-a9af-4da4-816a-7ccaef2d76fa)
